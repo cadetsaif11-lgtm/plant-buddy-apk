@@ -1,0 +1,6 @@
+{
+  "name": "PlantBuddy",
+  "description": "Track houseplant watering schedules, sunlight needs, reminders, care logs, and diagnose plant diseases using AI. Developed by Abdullah Saif Bin Nazrul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
